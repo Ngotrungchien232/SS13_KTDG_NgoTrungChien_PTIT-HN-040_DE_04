@@ -1,0 +1,95 @@
+================================================================
+HISTORY_PROMPTS.TXT
+Dự án: Tài liệu Đặc tả Hệ thống (SRS) - Hệ thống Quản lý Khách sạn & Resort
+Công cụ AI sử dụng: Antigravity (Google DeepMind)
+================================================================
+
+--- PHIÊN LÀM VIỆC: Xây dựng SRS Hotel Management System ---
+
+[PROMPT #01 - Khởi động dự án & Định hình phạm vi]
+Tôi là sinh viên IT đang làm bài tập lớn về Phân tích & Thiết kế Hệ thống. Chủ đề của tôi là "Hệ thống Quản lý Khách sạn & Resort". Hãy đóng vai một IT Consultant & System Analyst chuyên nghiệp và giúp tôi xây dựng tài liệu SRS hoàn chỉnh. Trước tiên, hãy phân tích bài toán và đề xuất cho tôi: (1) Các phân hệ (Module) nên có trong hệ thống, (2) Các đối tượng người dùng (Actors) sẽ tham gia, (3) Phạm vi hệ thống nên bao gồm những gì. Chưa cần viết tài liệu, chỉ cần phân tích và đề xuất.
+
+[PROMPT #02 - Làm sâu phân tích Actors]
+Tốt. Tôi đồng ý với 3 module chính. Nhưng tôi muốn làm rõ hơn về các Actor. Ngoài Khách hàng và Lễ tân, hãy phân tích thêm: Quản lý (Manager) và Admin Hệ thống cần có những quyền và chức năng gì khác biệt so với Lễ tân? Hãy mô tả chi tiết từng Actor và liệt kê các chức năng chính mà mỗi Actor được phép thực hiện trong hệ thống.
+
+[PROMPT #03 - Yêu cầu viết phần 1: Giới thiệu hệ thống]
+Bây giờ hãy bắt đầu viết tài liệu SRS. Viết Phần 1: Giới thiệu hệ thống (Introduction), bao gồm: mục đích tài liệu, phạm vi hệ thống, định nghĩa và viết tắt, tổng quan hệ thống. Hãy viết bằng tiếng Việt, chuyên nghiệp và chi tiết.
+
+[PROMPT #04 - Yêu cầu viết phần 2: Mô tả tổng quan hệ thống]
+Tiếp tục viết Phần 2: Mô tả tổng quan (System Overview), bao gồm: bối cảnh bài toán thực tế, các vấn đề hiện tại cần giải quyết (pain points), mục tiêu của hệ thống, và các ràng buộc về mặt kỹ thuật và nghiệp vụ.
+
+[PROMPT #05 - Yêu cầu viết User Stories cho từng Actor]
+Bây giờ hãy viết User Stories cho tất cả các Actor. Định dạng mỗi User Story theo chuẩn: "Với tư cách là [Actor], tôi muốn [hành động] để [mục đích/lợi ích]". Cần có ít nhất 5 User Story cho mỗi Actor: Khách hàng (Guest), Lễ tân (Receptionist), Quản lý (Manager), Admin.
+
+[PROMPT #06 - Yêu cầu bổ sung trường trạng thái vào Booking và làm sâu Use Cases]
+Tôi nhận thấy phần Use Case đang còn thiếu. Hãy bổ sung thêm:
+1. Thêm trường "trạng thái" (status) vào bảng Booking với các giá trị: Pending → Confirmed → CheckedIn → CheckedOut → Cancelled. Mô tả luồng chuyển đổi trạng thái này.
+2. Bổ sung Use Case "Xử lý hủy đặt phòng" với chính sách hoàn tiền.
+3. Bổ sung Use Case "Gửi thông báo tự động qua Email/SMS" khi trạng thái booking thay đổi.
+
+[PROMPT #07 - Yêu cầu viết đặc tả Use Case chi tiết cho UC quan trọng nhất]
+Hãy viết đặc tả Use Case chi tiết (Use Case Description) theo mẫu chuẩn cho 2 Use Case quan trọng nhất: (1) UC-01: Đặt phòng trực tuyến, (2) UC-02: Thực hiện Check-in. Mỗi Use Case cần có: Tên, Mô tả, Actor chính, Tiền điều kiện, Hậu điều kiện, Luồng chính (Main Flow), Luồng thay thế (Alternative Flow), Luồng ngoại lệ (Exception Flow).
+
+[PROMPT #08 - Yêu cầu thiết kế Module Dịch vụ chi tiết hơn]
+Module Dịch vụ & Tiện ích đang còn khá chung chung. Hãy làm chi tiết hơn cho module này. Cần bao gồm: (1) Danh mục dịch vụ cụ thể (Spa, Nhà hàng, Giặt ủi, Đưa đón sân bay, Tour du lịch), (2) Quy trình đặt và sử dụng dịch vụ, (3) Cách tính và tổng hợp phí dịch vụ vào hóa đơn cuối cùng, (4) Quy trình phê duyệt yêu cầu dịch vụ đặc biệt.
+
+[PROMPT #09 - Yêu cầu thiết kế CSDL và ERD]
+Hãy thiết kế cơ sở dữ liệu cho hệ thống. Cần:
+1. Liệt kê tất cả các bảng (Tables) cần thiết
+2. Với mỗi bảng, mô tả các trường (Fields), kiểu dữ liệu, và ràng buộc (PK, FK, NOT NULL, UNIQUE)
+3. Mô tả các mối quan hệ giữa các bảng (1-1, 1-N, N-N) và lý do thiết kế như vậy
+4. Đặc biệt chú ý thiết kế bảng trung gian cho quan hệ N-N (nhiều-nhiều)
+
+[PROMPT #10 - Yêu cầu bổ sung bảng và cột còn thiếu trong ERD]
+Sau khi xem xét ERD, tôi thấy còn thiếu một số thông tin quan trọng. Hãy bổ sung:
+1. Thêm bảng LICH_SU_PHONG (Room History) để theo dõi lịch sử sử dụng phòng
+2. Thêm bảng DANH_GIA (Review) để khách hàng đánh giá sau khi trả phòng
+3. Thêm trường "ngay_sua" và "nguoi_sua" (audit fields) vào các bảng quan trọng
+4. Giải thích tại sao cần bảng SU_DUNG_DV thay vì lưu trực tiếp vào HOA_DON
+
+[PROMPT #11 - Yêu cầu viết phần Yêu cầu phi chức năng]
+Hãy viết phần Yêu cầu Phi Chức Năng (Non-Functional Requirements) đầy đủ, bao gồm ít nhất:
+- Hiệu suất (Performance): thời gian phản hồi, số lượng người dùng đồng thời
+- Bảo mật (Security): xác thực, phân quyền, mã hóa dữ liệu
+- Khả năng sẵn sàng (Availability): uptime, backup
+- Khả năng mở rộng (Scalability)
+- Tính dễ sử dụng (Usability)
+- Tuân thủ pháp lý (Compliance): GDPR, luật bảo vệ dữ liệu cá nhân Việt Nam
+
+[PROMPT #12 - Yêu cầu bổ sung phần bảo mật và phân quyền chi tiết]
+Phần bảo mật cần chi tiết hơn. Hãy bổ sung:
+1. Ma trận phân quyền (Permission Matrix) cho tất cả các chức năng và từng Actor
+2. Quy trình xác thực 2 yếu tố (2FA) cho tài khoản quản lý
+3. Chính sách mật khẩu (Password Policy)
+4. Cơ chế ghi nhật ký (Audit Log) cho các hành động quan trọng
+
+[PROMPT #13 - Yêu cầu tạo sơ đồ Use Case bằng Mermaid]
+Hãy tạo sơ đồ Use Case cho toàn bộ hệ thống bằng cú pháp Mermaid. Sơ đồ phải thể hiện rõ 4 Actor (Khách hàng, Lễ tân, Quản lý, Admin) và tất cả các Use Case của 3 Module, với các đường kết nối thể hiện đúng mối quan hệ giữa Actor và Use Case.
+
+[PROMPT #14 - Yêu cầu tạo sơ đồ ERD bằng Mermaid]
+Hãy tạo sơ đồ ERD cho cơ sở dữ liệu bằng cú pháp Mermaid (dùng erDiagram). Sơ đồ phải thể hiện đúng tất cả các bảng, các trường quan trọng, và ký hiệu quan hệ chuẩn của ERD (||--o{, }|--|{, v.v.).
+
+[PROMPT #15 - Yêu cầu bổ sung và chỉnh sửa sơ đồ ERD]
+Sơ đồ ERD vừa tạo đang thiếu bảng DANH_GIA và LICH_SU_PHONG. Hãy cập nhật lại sơ đồ Mermaid để thêm 2 bảng này với đầy đủ các trường và mối quan hệ với các bảng hiện có. Đồng thời, sửa lại quan hệ giữa DAT_PHONG và HOA_DON từ 1-N thành 1-1 (vì mỗi booking chỉ có một hóa đơn tổng).
+
+[PROMPT #16 - Yêu cầu tạo sơ đồ Activity Diagram cho quy trình đặt phòng]
+Hãy tạo Activity Diagram (sơ đồ luồng hoạt động) cho quy trình đặt phòng và check-in bằng cú pháp Mermaid (dùng flowchart). Sơ đồ phải có swimlane cho 3 đối tượng: Khách hàng, Hệ thống, Lễ tân, và thể hiện rõ các điểm quyết định (decision points).
+
+[PROMPT #17 - Yêu cầu tạo sơ đồ kiến trúc hệ thống 3 tầng]
+Hãy tạo sơ đồ Kiến trúc Hệ thống (System Architecture) 3 tầng (Presentation - Application - Data) bằng Mermaid. Thể hiện rõ: các loại client (Web, Desktop, Mobile), các module trong tầng ứng dụng, và các thành phần lưu trữ dữ liệu (Database, Cache, File Storage).
+
+[PROMPT #18 - Yêu cầu viết phần kế hoạch triển khai và rủi ro]
+Hãy viết thêm 2 phần cuối của tài liệu SRS:
+1. Kế hoạch Triển khai (Deployment Plan): phân chia thành các giai đoạn (Phase), timeline ước tính
+2. Phân tích Rủi ro (Risk Analysis): liệt kê các rủi ro tiềm ẩn, mức độ ảnh hưởng, và biện pháp giảm thiểu
+
+[PROMPT #19 - Yêu cầu format và hoàn thiện toàn bộ tài liệu]
+Bây giờ hãy tổng hợp lại toàn bộ nội dung SRS thành một tài liệu hoàn chỉnh, có cấu trúc mục lục rõ ràng, đánh số các phần, và đảm bảo không có lỗi format. Tài liệu phải chuyên nghiệp, không có các câu mở đầu/kết thúc kiểu AI ("Here is your document", "I hope this helps"). Hãy chỉ output nội dung tài liệu thuần túy.
+
+[PROMPT #20 - Yêu cầu review và cải thiện chất lượng]
+Hãy đóng vai một senior Business Analyst và review lại toàn bộ tài liệu SRS vừa tạo. Chỉ ra các điểm còn yếu, thiếu logic nghiệp vụ, hoặc không nhất quán. Sau đó, hãy đề xuất và thực hiện các cải thiện cần thiết để nâng cao chất lượng tài liệu.
+
+================================================================
+Tổng số Prompt: 20 prompts
+Phương pháp: Step-by-step Prompting, Iterative Refinement
+================================================================
